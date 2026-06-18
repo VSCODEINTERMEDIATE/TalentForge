@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentForge</title>
+    <link rel="icon" href="TalentForge.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+ 
+  <div class="content-all">
+   
+    <nav>
+      <div class="logo">
+        <img src="TF.png" alt="Logo">
+        <span>TalentForge</span>
+      </div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#Acts">Acts</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+      </ul>
+      <label for="theme-toggle" class="star-btn">
+        <svg viewBox="0 0 24 24" class="star-shape">
+          <polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/>
+        </svg>
+      </label>
+    </nav>
+
+    <!-- Refined Professional Hero Section -->
+    <section class="hero">
+      <div class="badge">🚀 Discover Your Next Stage Act</div>
+      <h1>Welcome to TalentForge</h1>
+      <p class="hero-subtitle">An curated collection of creative, scientific, and technical talent show concepts designed for everyone.</p>
+      
+      <!-- Hero Stats Dashboard Grid -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">24+</span>
+          <span class="stat-label">Unique Acts</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">6</span>
+          <span class="stat-label">Core Fields</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Interactive</span>
+        </div>
+      </div>
+     
+      <div class="filter-controls">
+        <input type="radio" id="all" name="filter" checked>
+        <label for="all">✨ Show All</label>
+
+        <input type="radio" id="show-dance" name="filter">
+        <label for="show-dance">💃 Dance</label>
+
+        <input type="radio" id="show-coding" name="filter">
+        <label for="show-coding">💻 Coding</label>
+
+        <input type="radio" id="show-science" name="filter">
+        <label for="show-science">🔬 Science</label>
+
+        <input type="radio" id="show-reading" name="filter">
+        <label for="show-reading">📚 Reading</label>
+
+        <input type="radio" id="show-art" name="filter">
+        <label for="show-art">🎨 Art</label>
+
+        <input type="radio" id="show-math" name="filter">
+        <label for="show-math">🧮 Math</label>
+      </div>
+    </section>
+
+    <!-- Main Content Subject Grid Layout -->
+    <section class="subjects Acts" id="Acts">
+     
+      <div class="card dance-card">
+        <span class="card-tag">Performance</span>
+        <h2>💃 Dance</h2>
+        <p>Discover rhythm-and-rhyme beats, high-speed coordination, and stage storytelling.</p>
+        <a href="#dance-modal" class="btn">Explore Dance</a>
+      </div>
+
+      <div class="card coding-card">
+        <span class="card-tag">Technical</span>
+        <h2>💻 Coding</h2>
+        <p>Explore live game development modules and responsive AI showcases.</p>
+        <a href="#coding-modal" class="btn">Learn Coding</a>
+      </div>
+
+      <div class="card science-card">
+        <span class="card-tag">STEM</span>
+        <h2>🔬 Science</h2>
+        <p>Watch dramatic chemical reactions and physics static exhibits.</p>
+        <a href="#science-modal" class="btn">Learn Science</a>
+      </div>
+
+      <div class="card reading-card">
+        <span class="card-tag">Literature</span>
+        <h2>📚 Reading</h2>
+        <p>Experience dynamic character monologues and speed reading exhibitions.</p>
+        <a href="#reading-modal" class="btn">Start Reading</a>
+      </div>
+
+      <div class="card art-card">
+        <span class="card-tag">Creative</span>
+        <h2>🎨 Art & Design</h2>
+        <p>Watch rapid speed-painting shows and incredible glowing neon light dances.</p>
+        <a href="#art-modal" class="btn">See Art Acts</a>
+      </div>
+
+      <div class="card math-card">
+        <span class="card-tag">Logic</span>
+        <h2>🧮 Math Magic</h2>
+        <p>Watch rapid mental calculation displays, human calculator feats, and geometry art designs.</p>
+        <a href="#math-modal" class="btn">Learn Math</a>
+      </div>
+
+    </section>
+
+    <!-- Modals Section -->
+    <div id="dance-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>💃 Dance & Choreography Talent Show Acts</h2>
+        <div class="modal-body">
+          <h3>🎵 Rhythm & Rhyme</h3>
+          <p>Music is deeply rooted in timing, pacing, and beats, making it a perfect cross-curricular talent show routine.</p>
+          <ul>
+            <li><strong>The Rap Battle Beat:</strong> A solo student or small group can perform an energetic, choreographed hip-hop routine or rhythmic song to express their passion.</li>
+            <a class="KATSEYE" href="https://www.youtube.com/watch?v=vWmAIUQ_CeM&list=PL3-GY4X6vUZXpp735Ub0bbuaSgszGnZhC&index=1" target="_blank" rel="noopener noreferrer">K-POP "GNARLY" DANCE TUTORIAL</a>
+            <li><strong>The Human Drum Machine:</strong> A group of children holding rhythm pads or bucket drums perform a live percussive stomp routine, showcasing syncopated time signatures and complex beats.</li>
+            <a class="MRBOOM" href="https://www.youtube.com/watch?v=e-ab847VE9M" target="_blank" rel="noopener noreferrer">BUCKET DRUMMING LESSONS</a>
+            <li><strong>Symmetry Dance:</strong> A synchronized routine where pairs of children move as perfect mirror images of each other, showcasing horizontal, vertical, and rotational movement patterns to an upbeat track.</li>
+            <a class="JABBA" href="https://www.youtube.com/watch?v=Qrqo_WoOUS8&t=391s">SYMMETRICAL JABBAWOCKEES DANCE</a>
+          </ul>
+          <h3>🧩 Rapid Fire Dancers (Speed & Coordination)</h3>
+          <p>Highly visual, high-speed skill acts demonstrate an impressive command over spatial awareness and physical pacing.</p>
+          <a class="SPEED" href="https://www.youtube.com/watch?v=X33x_D5_4HI" target="_blank" rel="noopener noreferrer">RAT DANCE TUTORIAL</a>
+          <ul>
+            <li><strong>The Jump Rope Remix:</strong> A fast-paced jump rope routine set to high-tempo music, combining gymnastics twists and swift foot movements under flashing stage spotlights.</li>
+            <li><strong>The Street Dance Showdown:</strong> A crew of dancers takes turns performing quick, energetic locking and breaking moves under a counting timer to see who has the sharpest execution.</li>
+            <li><strong>Twister:</strong> Two students play a high-stakes game on a custom mat where they must reach colorful targets matching rapid-fire timing cues shouted out by a host.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="coding-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>💻 Coding Showcases</h2>
+        <div class="modal-body">
+          <h3>🎮 Live Game Dev Showcase</h3>
+          <p>Students present a game they coded entirely by themselves, walking the audience through variables and control logic loops.</p>
+          <a class="SCRATCH" href="https://scratch.mit.edu/" target="_blank" rel="noopener noreferrer">SCRATCH</a>
+          <h3>🤖 AI and Robotics Display</h3>
+          <p>A demonstration showing how physical machinery reads conditional statements to navigate mazes or sort objects live on stage.</p>
+          <a class="MAZE" href="https://www.instructables.com/Maze-Solving-Robot-Using-OpenCV/" target="_blank" rel="noopener noreferrer">MAZE FINDER</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="science-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>🔬 Science Experiments</h2>
+        <div class="modal-body">
+          <h3>🌋 Chemical Reactions</h3>
+          <p>Spectacular, safe chemical transformations showcasing rapid expansion and safe exothermic heat energy triggers.</p>
+          <a class="SCIENCE" href="https://www.weareteachers.com/easy-science-experiments/" target="_blank" rel="noopener noreferrer">SCIENCE EXPERIMENTS</a>
+          <h3>⚡ Static Electricity Wonders</h3>
+          <p>Using a Van de Graaff generator to visually demonstrate electron physics, atomic charges, and invisible force fields.</p>
+          <a class="VAAN" href="https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT-oy-766YxkHNrUwcV1SAkLf7QD2GewTgXcMkcpyEbs1_D42Xj" target="_blank" rel="noopener noreferrer">VAAN DE GRAFF GENERATOR</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="reading-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>📚 Reading & Drama</h2>
+        <div class="modal-body">
+          <h3>🎭 Character Monologues</h3>
+          <p>Students read and bring classic literary figures to life through dynamic vocal inflections, expressions, and posture changes.</p>
+          <h3>📖 Speed Reading Challenge</h3>
+          <p>An exhibition testing textual retention speed, showing how chunks of literature can be rapidly systematically parsed.</p>
+          <a class="RECITAL" href="https://www.bing.com/ck/a?!&&p=3a586e910f2636c0b1d2e78aefdcb47c44f0945a8b76af166431e570f2589eddJmltdHM9MTc4MTc0MDgwMA&ptn=3&ver=2&hsh=4&fclid=1617fb73-a89a-66ee-3429-ec5ea9fe67d5&psq=recital+tips&u=a1aHR0cHM6Ly9yZXNvdW5kc2Nob29sLmNvbS9yZWNpdGFsLWNoZWNrbGlzdC8" target="_blank" rel="noopener noreferrer">RECITAL</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="art-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>🎨 Art & Design Talent Show Acts</h2>
+        <div class="modal-body">
+          <h3>⚡ Glow-in-the-Dark Light Painting</h3>
+          <p>Students use bright LED torches or glow sticks on a dark stage to paint shapes and words in the air while a camera captures the glowing trails live on a big screen!</p>
+          <h3>⏱️ The 3-Minute Speed Painting Challenge</h3>
+          <p>An artist races against a ticking giant countdown clock to paint a huge, secret portrait upside down. Right at the last second, they flip it right-side up to reveal a famous face or school mascot!</p>
+          <a class="UPSIDEDOWN" href="https://www.youtube.com/watch?v=O9l3RTIxrz4" target="_blank" rel="noopener noreferrer">ART PAINTING</a>
+          <h3>🖼️ The Living Masterpiece</h3>
+          <p>Students dress up as famous historic paintings inside huge cardboard picture frames. When the "Museum Guard" turns their back, the paintings come to life and dance around the stage!</p>
+          <a class="MUSEUM" href="https://www.youtube.com/watch?v=rUffj0LXpHg" target="_blank" rel="noopener noreferrer">A NIGHT AT THE MUSEUM</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="math-modal" class="modal-overlay">
+      <div class="modal-content">
+        <a href="#Acts" class="modal-close">&times;</a>
+        <h2>🧮 Math Magic Demonstrations</h2>
+        <div class="modal-body">
+          <h3>⚡ Human Calculator Blitz</h3>
+          <p>Students stun the audience by racing against pocket calculators to solve multi-digit multiplication formulas, square roots, and long divisions entirely in their heads.</p>
+          <a class="MATHS" href="https://laughingsquid.com/speed-math-competition/" target="_blank" rel="noopener noreferrer">MATHS SPEED</a>
+          <h3>📅 The Day Finder Grid</h3>
+          <p>An interactive challenge where audience members shout out any random historic calendar date, and the student calculates the exact day of the week in under three seconds flat.</p>
+          <h3>🔷 Geometric Mathemagic Origami</h3>
+          <p>A fast-paced structural building demonstration transforming massive, flat paper sheets into intricate 3D geometric shapes and polyhedrons to show advanced spatial topology.</p>
+          <a class="Origami" href="https://mathigon.org/origami" target="_blank" rel="noopener noreferrer">Math Origami</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz Interaction Section -->
+    <section class="quiz-section" id="quiz">
+      <h2>🧠 TalentForge Quiz</h2>
+      <p class="quiz-subtitle">Test your skills with our animated flashcard deck!</p>
+     
+      <div class="deck-wrapper">
+        <input type="radio" id="card-one-active" name="deck-nav" checked class="deck-toggle">
+        <input type="radio" id="card-two-active" name="deck-nav" class="deck-toggle">
+        <input type="radio" id="card-three-active" name="deck-nav" class="deck-toggle">
+        <input type="radio" id="card-four-active" name="deck-nav" class="deck-toggle">
+       
+        <div class="quiz-progress-bar">
+          <div class="progress-fill"></div>
+          <span class="progress-text"></span>
+        </div>
+       
+        <div class="flashcard-deck">
+         
+          <div class="quiz-card card-one">
+            <h3>Question 1: Which dance act features two dancers moving as perfect mirror images?</h3>
+            <div class="quiz-options">
+              <input type="radio" id="q1-a" name="q1">
+              <label for="q1-a" class="wrong">A) The Rap Battle Beat <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q1-b" name="q1">
+              <label for="q1-b" class="wrong">B) The Human Drum Machine <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q1-c" name="q1">
+              <label for="q1-c" class="correct">C) Symmetry Dance <span class="status-msg">🎉 Correct!</span></label>
+            </div>
+            <label for="card-two-active" class="next-deck-btn">Next Flashcard &rarr;</label>
+          </div>
+
+          <div class="quiz-card card-two">
+            <h3>Question 2: Which routine features a fast-paced game with rapid-fire timing cues?</h3>
+            <div class="quiz-options">
+              <input type="radio" id="q2-a" name="q2">
+              <label for="q2-a" class="wrong">A) The Style Clash Comedy <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q2-b" name="q2">
+              <label for="q2-b" class="wrong">B) The Shadow Story <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q2-c" name="q2">
+              <label for="q2-c" class="correct">C) Rhythm Twister <span class="status-msg">🎉 Correct!</span></label>
+            </div>
+            <label for="card-three-active" class="next-deck-btn">Next Flashcard &rarr;</label>
+          </div>
+
+          <div class="quiz-card card-three">
+            <h3>Question 3: In Coding, what loops do students showcase to walk through logic?</h3>
+            <div class="quiz-options">
+              <input type="radio" id="q3-a" name="q3">
+              <label for="q3-a" class="correct">A) Control Logic Loops <span class="status-msg">🎉 Correct!</span></label>
+
+              <input type="radio" id="q3-b" name="q3">
+              <label for="q3-b" class="wrong">B) Static Loops <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q3-c" name="q3">
+              <label for="q3-c" class="wrong">C) Shadow Loops <span class="status-msg">❌ Incorrect</span></label>
+            </div>
+            <label for="card-four-active" class="next-deck-btn">Next Flashcard &rarr;</label>
+          </div>
+
+          <div class="quiz-card card-four">
+            <h3>Question 4: Which art routine involves creating artwork completely upside down?</h3>
+            <div class="quiz-options">
+              <input type="radio" id="q4-a" name="q4">
+              <label for="q4-a" class="wrong">A) The Living Masterpiece <span class="status-msg">❌ Incorrect</span></label>
+
+              <input type="radio" id="q4-b" name="q4">
+              <label for="q4-b" class="correct">B) 3-Minute Speed Painting <span class="status-msg">🎉 Correct!</span></label>
+
+              <input type="radio" id="q4-c" name="q4">
+              <label for="q4-c" class="wrong">C) Light Painting <span class="status-msg">❌ Incorrect</span></label>
+            </div>
+            <label for="card-one-active" class="next-deck-btn">Back to Start &larr;</label>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="quote">
+      🌟 "Everyone has talent. What is rare is the courage to follow the talent to the dark place where it leads." - Erica Jong
+    </div>
+
+    <footer>
+      <p>© 2026 TalentForge | An Act For Everyone</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
+
